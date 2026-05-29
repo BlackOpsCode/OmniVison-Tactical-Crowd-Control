@@ -31,15 +31,6 @@ Unlike standard monolithic CV scripts, this repository is engineered following *
 
 ### 1. Installation
 
-Clone the repository and install the production dependencies inside your virtual environment:
-
-```bash
-# Clone the repository
-git clone [https://github.com/yourusername/crowdguard-ai.git](https://github.com/yourusername/crowdguard-ai.git)
-cd crowdguard-ai
-
-# Activate your virtual environment (e.g., ai_env)
-source ai_env/bin/activate
-
-# Install required dependencies
-pip install -r requirements.txt
+Clone the repository
+Install production dependencies via requirements.txt with flag -r in your specially crated virtual enviroment
+Run main.py with python[version] flag and start monitoring
