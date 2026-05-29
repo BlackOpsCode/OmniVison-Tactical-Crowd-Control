@@ -1,0 +1,45 @@
+# ====================================================================
+# 🛡️ OMNIVISION AI - PROIECT GITIGNORE (Traffic & Logistics)
+# ====================================================================
+
+# 1. Medii virtuale și dependențe
+ai_env/
+env/
+venv/
+.env
+__pycache__/
+*.pyc
+
+# 2. Resurse Media și Date (Traffic Feeds)
+# Nu urcăm pe GitHub fișierele video brute sau înregistrările de trafic
+footages/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.ts
+# Nu urcăm log-uri de date sau exporturi CSV/JSON de la analize
+*.csv
+*.json
+*.log
+*.sqlite
+*.db
+
+# 3. Modele AI și Greutăți (Weights)
+*.pt
+*.onnx
+*.engine
+*.weights
+models/
+
+# 4. Configurații IDE și Sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+
+# 5. Output-uri temporare
+runs/
+outputs/
+temp/
